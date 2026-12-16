@@ -1,0 +1,8 @@
+node_modules/
+ios/Pods/
+ios/build/
+ios/.xcode.env.local
+*.xcworkspace/
+xcuserdata/
+.DS_Store
+*.jsbundle
